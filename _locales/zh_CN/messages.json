@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "RackNerd noVNC 增强工具"
+  },
+  "extDesc": {
+    "message": "为 RackNerd noVNC 终端提供右键粘贴、内容编辑、滚轮滚动等增强功能"
+  },
+  "confirmPaste": {
+    "message": "确认粘贴"
+  },
+  "cancel": {
+    "message": "取消"
+  },
+  "confirm": {
+    "message": "确认粘贴"
+  },
+  "charCount": {
+    "message": "共 $COUNT$ 个字符",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "editHint": {
+    "message": "💡 提示：可以编辑上方内容后再粘贴"
+  },
+  "clipboardEmpty": {
+    "message": "剪贴板为空"
+  },
+  "pasteSuccess": {
+    "message": "✓ 正在发送 $COUNT$ 个字符...",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pasteFailed": {
+    "message": "✗ $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "clipboardPermission": {
+    "message": "⚠ 请允许访问剪贴板"
+  },
+  "sendStringNotFound": {
+    "message": "sendString 函数不存在，请等待页面加载完成"
+  },
+  "autoConfirmTitle": {
+    "message": "自动粘贴"
+  },
+  "autoConfirmDesc": {
+    "message": "右键时直接粘贴，不显示确认对话框"
+  },
+  "settings": {
+    "message": "⚙️ 设置"
+  },
+  "usageTitle": {
+    "message": "📖 使用方法"
+  },
+  "usageStep1": {
+    "message": "复制需要粘贴的文本"
+  },
+  "usageStep2": {
+    "message": "在 noVNC 服务器终端区域右键"
+  },
+  "usageStep3": {
+    "message": "内容将自动输入到远程终端"
+  },
+  "featuresTitle": {
+    "message": "✨ 功能特性"
+  },
+  "feature1": {
+    "message": "✅ 支持终端显示区域直接右键"
+  },
+  "feature2": {
+    "message": "✅ 自动逐字符发送文本"
+  },
+  "feature3": {
+    "message": "✅ 支持大小写和特殊字符"
+  },
+  "feature4": {
+    "message": "✅ 实时操作反馈"
+  },
+  "statusLabel": {
+    "message": "状态："
+  },
+  "statusActive": {
+    "message": "✓ 当前页面已生效"
+  },
+  "statusInactive": {
+    "message": "⚠ 仅在 RackNerd 页面生效"
+  },
+  "version": {
+    "message": "版本 1.0.0"
+  },
+  "saved": {
+    "message": "✓ 已保存"
+  },
+  "optionsTitle": {
+    "message": "扩展选项"
+  },
+  "optionsDesc": {
+    "message": "配置扩展设置"
+  },
+  "aboutTitle": {
+    "message": "关于"
+  },
+  "aboutDesc": {
+    "message": "为 RackNerd noVNC 终端提供右键粘贴、内容编辑、滚轮滚动等增强功能。"
+  }
+}

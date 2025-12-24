@@ -1,0 +1,116 @@
+{
+  "extName": {
+    "message": "RackNerd noVNC Enhancer"
+  },
+  "extDesc": {
+    "message": "Enhance RackNerd noVNC terminal with right-click paste, content editing, wheel scrolling and more"
+  },
+  "confirmPaste": {
+    "message": "Confirm Paste"
+  },
+  "cancel": {
+    "message": "Cancel"
+  },
+  "confirm": {
+    "message": "Confirm Paste"
+  },
+  "charCount": {
+    "message": "$COUNT$ characters",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "editHint": {
+    "message": "💡 Tip: You can edit the content above before pasting"
+  },
+  "clipboardEmpty": {
+    "message": "Clipboard is empty"
+  },
+  "pasteSuccess": {
+    "message": "✓ Sending $COUNT$ characters...",
+    "placeholders": {
+      "count": {
+        "content": "$1"
+      }
+    }
+  },
+  "pasteFailed": {
+    "message": "✗ $ERROR$",
+    "placeholders": {
+      "error": {
+        "content": "$1"
+      }
+    }
+  },
+  "clipboardPermission": {
+    "message": "⚠ Please allow clipboard access"
+  },
+  "sendStringNotFound": {
+    "message": "sendString function not found, please wait for page to load"
+  },
+  "autoConfirmTitle": {
+    "message": "Auto Paste"
+  },
+  "autoConfirmDesc": {
+    "message": "Paste directly without showing confirmation dialog"
+  },
+  "settings": {
+    "message": "⚙️ Settings"
+  },
+  "usageTitle": {
+    "message": "📖 How to Use"
+  },
+  "usageStep1": {
+    "message": "Copy the text you want to paste"
+  },
+  "usageStep2": {
+    "message": "Right-click in the noVNC server terminal area"
+  },
+  "usageStep3": {
+    "message": "Content will be sent to remote terminal automatically"
+  },
+  "featuresTitle": {
+    "message": "✨ Features"
+  },
+  "feature1": {
+    "message": "✅ Right-click paste in terminal area"
+  },
+  "feature2": {
+    "message": "✅ Auto character-by-character sending"
+  },
+  "feature3": {
+    "message": "✅ Support uppercase and special characters"
+  },
+  "feature4": {
+    "message": "✅ Real-time operation feedback"
+  },
+  "statusLabel": {
+    "message": "Status: "
+  },
+  "statusActive": {
+    "message": "✓ Active on this page"
+  },
+  "statusInactive": {
+    "message": "⚠ Only works on RackNerd pages"
+  },
+  "version": {
+    "message": "Version 1.0.0"
+  },
+  "saved": {
+    "message": "✓ Saved"
+  },
+  "optionsTitle": {
+    "message": "Extension Options"
+  },
+  "optionsDesc": {
+    "message": "Configure extension settings"
+  },
+  "aboutTitle": {
+    "message": "About"
+  },
+  "aboutDesc": {
+    "message": "Enhance RackNerd noVNC terminal with right-click paste, content editing, and wheel scrolling."
+  }
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RackNerd noVNC Enhancer</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>RackNerd noVNC</h1>
+    </div>
+
+    <div class="content">
+      <div class="settings-section">
+        <h2 data-i18n="settings"></h2>
+
+        <div class="setting-item">
+          <div class="setting-label">
+            <span class="setting-title" data-i18n="autoConfirmTitle"></span>
+            <span class="setting-desc" data-i18n="autoConfirmDesc"></span>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" id="autoConfirm">
+            <span class="toggle-slider"></span>
+          </label>
+        </div>
+      </div>
+
+      <div class="quick-guide">
+        <h3 data-i18n="usageTitle"></h3>
+        <p data-i18n="usageStep2"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
